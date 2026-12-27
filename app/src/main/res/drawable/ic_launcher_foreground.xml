@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A tap point with a pulse travelling around it: one tap, repeated. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M75.67,50.18A22,22 0 1,1 57.82,32.33"
+        android:strokeWidth="5.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65.06,38.44a4.5,4.5 0 1,1 9.0,0a4.5,4.5 0 1,1 -9.0,0z" />
+    <path
+        android:fillColor="#00D1A0"
+        android:pathData="M44.50,54.00a9.5,9.5 0 1,1 19.0,0a9.5,9.5 0 1,1 -19.0,0z" />
+</vector>

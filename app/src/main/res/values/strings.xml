@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Auto Clicker Pro 2027</string>
+
+    <string name="home_installed_title">Installed correctly</string>
+    <string name="home_installed_body">This is the first test build. The auto clicker itself comes in the next build.</string>
+    <string name="home_device_title">This device</string>
+    <string name="home_device_model">Model</string>
+    <string name="home_device_android">Android</string>
+    <string name="home_device_android_value">%1$s (API %2$d)</string>
+    <string name="home_app_version">App version</string>
+</resources>
